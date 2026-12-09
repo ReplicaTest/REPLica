@@ -536,7 +536,7 @@ If you use the tool, I'd be happy to know about it, drop me a line on
 [idris tests]: https://github.com/idris-lang/Idris2/tree/master/tests
 [golden]: https://ro-che.info/articles/2017-12-04-golden-tests
 [test file]: https://github.com/ReplicaTest/REPLica/blob/main/tests.dhall
-[gitlab ci]: https://docs.gitlab.com/ee/ci/README.html
+[gitlab ci]: https://docs.gitlab.com/ci/
 [github actions]: https://github.com/features/actions
 [contribution guidelines]: /CONTRIBUTING.md
 [json documentation]: /documentation/README_JSON.md
